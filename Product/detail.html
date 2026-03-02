@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | RO Care India</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .active-tab {
+            color: #4f46e5;
+            border-bottom: 2px solid #4f46e5;
+        }
+
+        /* Star Rating Colors */
+        .star-filled {
+            color: #fbbf24;
+            fill: #fbbf24;
+        }
+
+        .star-empty {
+            color: #e5e7eb;
+            fill: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-[Poppins]">
+
+
+    <!-- NAVBAR -->
+    <header class="navbar fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <a href="/">
+                <img src="/assets/images/No-logo.svg" alt="RO Care India">
+            </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links hidden lg:flex">
+            <a href="/">Home</a>
+            <a href="/services/">Services</a>
+            <a href="/Product/">Products</a>
+            <a href="/Spare-part/">Spare Parts</a>
+            <a href="/Contact-us/">Contact</a>
+        </nav>
+
+        <!-- Actions & Mobile Menu Button -->
+        <div class="nav-actions">
+            <!-- Call Button (Visible on Desktop) -->
+            <a href="tel:9311587744" class="btn-call hidden sm:flex">
+                <svg viewBox="0 0 24 24" class="icon w-5 h-5 fill-current">
+                    <path
+                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                </svg>
+                <span>93115 87744</span>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/9311587744" target="_blank" class="icon-whatsapp">
+                <svg viewBox="0 0 24 24" class="icon w-8 h-8 fill-current">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+            </a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+
+    <div id="loading" class="min-h-screen flex items-center justify-center pt-20">
+        <div class="animate-spin rounded-full h-16 w-16 border-b-4 border-indigo-600"></div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div id="product-container" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:pt-28">
+
+        <!-- TOP SECTION: IMAGES & INFO -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+            <!-- LEFT: IMAGE GALLERY -->
+            <div class="space-y-4">
+                <div
+                    class="aspect-square bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200/50 group">
+                    <div class="w-full h-full relative flex items-center justify-center bg-white">
+                        <img id="main-image"
+                            class="max-w-full max-h-full object-contain transition-all duration-500 scale-100 group-hover:scale-110"
+                            src="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: INFO & BUY -->
+            <div class="space-y-6">
+                <div>
+                    <h1 id="product-name" class="text-2xl lg:text-3xl font-bold text-slate-900 leading-tight mb-2"></h1>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <div
+                            class="flex items-center space-x-2 px-3 py-1 rounded-full font-medium bg-emerald-100 text-emerald-700 text-sm">
+                            <div class="w-2 h-2 rounded-full animate-pulse bg-emerald-500"></div>
+                            <span id="stock-status">In Stock</span>
+                        </div>
+                        <div class="flex items-center gap-1">
+                            <div id="top-stars" class="flex"></div> <!-- Stars injected by JS -->
+                            <span id="rating-text" class="text-sm text-slate-600 ml-1 hover:underline cursor-pointer"
+                                onclick="switchTab('reviews')"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Price Box -->
+                <div class="bg-gray-100 p-1 rounded-2xl shadow-lg">
+                    <div class="bg-white rounded-2xl p-5">
+                        <p class="text-sm text-slate-500 font-medium mb-1">Special Price</p>
+                        <div class="flex items-baseline space-x-3">
+                            <span id="product-price" class="text-4xl font-bold text-slate-900"></span>
+                            <span id="product-old-price" class="text-lg text-gray-400 line-through hidden"></span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-2 flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-indigo-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            Inclusive of all taxes
+                        </p>
+                        <p class="text-xs text-gray-500 mt-1 ml-6">Delivery charges applied based on location*</p>
+
+                        <div class="mt-6 space-y-3">
+                            <button
+                                class="w-full py-3.5 rounded-xl font-bold text-lg bg-green-500 text-white shadow-lg hover:bg-green-600 transition-all flex items-center justify-center space-x-2">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                <span>Add to Cart</span>
+                            </button>
+                            <div class="flex gap-4">
+                                <button
+                                    class="flex-1 py-3 rounded-xl font-medium border border-gray-200 hover:bg-gray-50 flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                    </svg>
+                                    Wishlist
+                                </button>
+                                <button
+                                    class="flex-1 py-3 rounded-xl font-medium border border-gray-200 hover:bg-gray-50 flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                                    </svg>
+                                    Share
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM SECTION: TABS -->
+        <div class="mt-16 bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+            <!-- Tabs Header -->
+            <div class="border-b border-gray-200">
+                <nav class="flex overflow-x-auto" id="tabs-nav">
+                    <button onclick="switchTab('description')" id="btn-description"
+                        class="active-tab flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-700 hover:bg-gray-50 transition-colors">Description</button>
+                    <button onclick="switchTab('specs')" id="btn-specs"
+                        class="flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors">Specifications</button>
+                    <button onclick="switchTab('features')" id="btn-features"
+                        class="flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors">Features</button>
+                    <button onclick="switchTab('reviews')" id="btn-reviews"
+                        class="flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors">Reviews</button>
+                    <button onclick="switchTab('faqs')" id="btn-faqs"
+                        class="flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors">FAQs</button>
+                </nav>
+            </div>
+
+            <!-- Tabs Content -->
+            <div class="p-6 lg:p-10 bg-gray-50 min-h-[300px]">
+
+                <!-- 1. Description -->
+                <div id="tab-description" class="tab-content block">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Product Description</h3>
+                    <p id="desc-text" class="text-gray-700 leading-relaxed text-lg"></p>
+                </div>
+
+                <!-- 2. Specifications -->
+                <div id="tab-specs" class="tab-content hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Technical Specifications</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="specs-grid">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+                <!-- 3. Features -->
+                <div id="tab-features" class="tab-content hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Key Features</h3>
+                    <ul id="features-list" class="grid grid-cols-1 md:grid-cols-2 gap-y-3 gap-x-8">
+                        <!-- Injected via JS -->
+                    </ul>
+                </div>
+
+                <!-- 4. Reviews -->
+                <div id="tab-reviews" class="tab-content hidden">
+                    <div class="flex flex-col md:flex-row gap-8 items-start mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center min-w-[200px]">
+                            <div id="big-rating" class="text-5xl font-bold text-gray-900 mb-1">4.5</div>
+                            <div id="big-stars" class="flex justify-center text-amber-400 mb-2"></div>
+                            <div id="total-reviews-count" class="text-sm text-gray-500">Based on 0 reviews</div>
+                        </div>
+                        <div class="flex-1 w-full">
+                            <div class="flex justify-between items-center mb-4">
+                                <h3 class="text-2xl font-bold text-gray-900">Customer Reviews</h3>
+                                <button
+                                    class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700">Write
+                                    a Review</button>
+                            </div>
+                            <div id="reviews-list" class="space-y-6">
+                                <!-- Reviews injected here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. FAQs -->
+                <div id="tab-faqs" class="tab-content hidden">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h3>
+                    <div id="faq-list" class="space-y-4 max-w-3xl">
+                        <!-- FAQs injected here -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 pt-16 pb-8 border-t border-gray-800" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12 text-center md:text-left">
+
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-6">
+                        <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center text-white font-bold">
+                            RO</div>
+                        <span class="font-bold text-lg text-white">CareIndia</span>
+                    </div>
+                    <p class="text-sm leading-relaxed mb-6">Providing pure and safe drinking water solutions since 2015.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="/" class="hover:text-blue-500 transition">Home</a></li>
+                        <li><a href="/services/" class="hover:text-blue-500 transition">Services</a></li>
+                        <li><a href="/Product/" class="hover:text-blue-500 transition">Products</a></li>
+                        <li><a href="/Contact-us/" class="hover:text-blue-500 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex flex-col md:flex-row items-center md:items-start gap-3">
+                            <span class="text-blue-500">📍</span>
+                            <span>Chandigarh, India - 110020</span>
+                        </li>
+                        <li class="flex flex-col md:flex-row items-center gap-3">
+                            <span class="text-blue-500">📞</span>
+                            <a href="tel:9311587744" class="hover:text-white">+91 93115 87744</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-xs text-gray-500">&copy; 2026 RO Care India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // --- Tab Switching ---
+        function switchTab(name) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`tab-${name}`).classList.remove('hidden');
+
+            document.querySelectorAll('#tabs-nav button').forEach(btn => {
+                btn.className = "flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors";
+            });
+            document.getElementById(`btn-${name}`).className = "active-tab flex-1 min-w-[120px] py-4 px-6 text-sm font-bold uppercase tracking-wider text-indigo-600 bg-white border-t border-x border-gray-200 rounded-t-lg -mb-px";
+        }
+
+        // --- Helper: Generate Stars ---
+        function getStarsHtml(rating) {
+            let html = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= rating) {
+                    html += `<svg class="w-4 h-4 star-filled" viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>`;
+                } else {
+                    html += `<svg class="w-4 h-4 star-empty" viewBox="0 0 24 24"><path fill="currentColor" d="M22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.64-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.01 4.38.38-3.32 2.88 1 4.28L12 15.4z"/></svg>`;
+                }
+            }
+            return html;
+        }
+
+        // --- Main Load Logic ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const id = params.get('id');
+            const IMG_PATH = '/assets/images/';
+
+            if (!id) { window.location.href = 'index.html'; return; }
+
+            fetch('/data/products.json')
+                .then(res => res.json())
+                .then(data => {
+                    const product = data.find(p => p.id == id);
+                    if (!product) { alert('Product not found'); return; }
+
+                    // 1. Basic Info
+                    document.title = product.name;
+                    document.getElementById('product-name').textContent = product.name;
+                    document.getElementById('product-price').textContent = `₹${product.price.toLocaleString()}`;
+                    document.getElementById('main-image').src = product.image ? `${IMG_PATH}${product.image}` : `${IMG_PATH}brand_292.png`;
+                    document.getElementById('stock-status').textContent = product.badge || "In Stock";
+
+                    if (product.old_price) {
+                        const old = document.getElementById('product-old-price');
+                        old.textContent = `₹${product.old_price.toLocaleString()}`;
+                        old.classList.remove('hidden');
+                    }
+
+                    // Ratings Header
+                    document.getElementById('top-stars').innerHTML = getStarsHtml(product.rating);
+                    document.getElementById('rating-text').textContent = `${product.rating} (${product.reviews_count || 0} Reviews)`;
+
+                    // 2. Description
+                    document.getElementById('desc-text').innerHTML = product.description || "No description available.";
+
+                    // 3. Specifications
+                    const specsGrid = document.getElementById('specs-grid');
+                    if (product.specifications) {
+                        for (const [key, value] of Object.entries(product.specifications)) {
+                            specsGrid.innerHTML += `
+                                <div class="flex justify-between border-b border-gray-200 py-3">
+                                    <span class="font-medium text-gray-500">${key}</span>
+                                    <span class="font-semibold text-gray-900">${value}</span>
+                                </div>`;
+                        }
+                    }
+
+                    // 4. Features
+                    const featList = document.getElementById('features-list');
+                    if (product.features) {
+                        product.features.forEach(feat => {
+                            featList.innerHTML += `
+                                <li class="flex items-start text-gray-700">
+                                    <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                    ${feat}
+                                </li>`;
+                        });
+                    }
+
+                    // 5. Reviews
+                    document.getElementById('big-rating').textContent = product.rating;
+                    document.getElementById('big-stars').innerHTML = getStarsHtml(Math.round(product.rating));
+                    document.getElementById('total-reviews-count').textContent = `Based on ${product.reviews_count || 0} reviews`;
+
+                    const reviewsList = document.getElementById('reviews-list');
+                    if (product.reviews && product.reviews.length > 0) {
+                        product.reviews.forEach(rev => {
+                            reviewsList.innerHTML += `
+                                <div class="border-b border-gray-100 pb-6 last:border-0">
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <div class="font-bold text-gray-900">${rev.name}</div>
+                                        <div class="text-xs text-green-600 bg-green-50 px-2 py-0.5 rounded-full">Verified Purchase</div>
+                                    </div>
+                                    <div class="flex items-center text-xs text-gray-500 mb-2">
+                                        <div class="flex text-amber-400 mr-2">${getStarsHtml(rev.rating)}</div>
+                                        <span>${rev.date}</span>
+                                    </div>
+                                    <h4 class="font-bold text-gray-800 text-sm mb-1">${rev.title}</h4>
+                                    <p class="text-gray-600 text-sm">${rev.comment}</p>
+                                </div>`;
+                        });
+                    } else {
+                        reviewsList.innerHTML = '<p class="text-gray-500 italic">No reviews yet.</p>';
+                    }
+
+                    // 6. FAQs
+                    const faqList = document.getElementById('faq-list');
+                    if (product.faqs && product.faqs.length > 0) {
+                        product.faqs.forEach(faq => {
+                            faqList.innerHTML += `
+                                <details class="group bg-white rounded-xl shadow-sm border border-gray-200">
+                                    <summary class="flex justify-between items-center cursor-pointer p-4 font-semibold text-gray-800 list-none">
+                                        ${faq.q}
+                                        <span class="transition group-open:rotate-180">
+                                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+                                        </span>
+                                    </summary>
+                                    <div class="text-gray-600 px-4 pb-4 border-t border-gray-100 pt-3">
+                                        ${faq.a}
+                                    </div>
+                                </details>`;
+                        });
+                    } else {
+                        faqList.innerHTML = '<p class="text-gray-500">No FAQs available.</p>';
+                    }
+
+                    // Reveal Interface
+                    document.getElementById('loading').classList.add('hidden');
+                    document.getElementById('product-container').classList.remove('hidden');
+                });
+        });
+    </script>
+</body>

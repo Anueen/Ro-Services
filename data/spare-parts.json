@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "name": "CSM RO Membrane 80 GPD",
+        "category": "Membranes",
+        "price": 850,
+        "old_price": 1200,
+        "image": "CSM_RO_Membrane.webp",
+        "badge": "Best Seller",
+        "description": "High rejection membrane for salty water."
+    },
+    {
+        "id": 2,
+        "name": "100 GPD Booster Pump",
+        "category": "Pumps",
+        "price": 1450,
+        "old_price": 2200,
+        "image": "100_GPD_Booster_Pump.webp",
+        "badge": "Heavy Duty",
+        "description": "Copper winding pump for long life."
+    },
+    {
+        "id": 3,
+        "name": "Pre-Filter Housing Kit",
+        "category": "Filters",
+        "price": 450,
+        "old_price": 650,
+        "image": "Pre-Filter_Housing_Kit.webp",
+        "badge": null,
+        "description": "Includes bowl, key, and spun filter."
+    },
+    {
+        "id": 4,
+        "name": "UV Lamp (Philips)",
+        "category": "Electronics",
+        "price": 350,
+        "old_price": 500,
+        "image": "uv-lamp-philips.webp",
+        "badge": "Original",
+        "description": "11 Watt UV Lamp for bacteria killing."
+    },
+    {
+        "id": 5,
+        "name": "Sediment & Carbon Filter Set",
+        "category": "Filters",
+        "price": 550,
+        "old_price": 900,
+        "image": "sediment-carbon-filter-set.webp",
+        "badge": "Combo Deal",
+        "description": "Inline filters for bad smell removal."
+    },
+    {
+        "id": 6,
+        "name": "24V DC Power Adaptor",
+        "category": "Electronics",
+        "price": 450,
+        "old_price": 700,
+        "image": "24v-dc-power-adaptor.webp",
+        "badge": null,
+        "description": "2.5 AMP SMPS for RO Water Purifiers."
+    },
+    {
+        "id": 7,
+        "name": "TDS Controller Kit",
+        "category": "Electronics",
+        "price": 650,
+        "old_price": 950,
+        "image": "tds-controller-kit.webp",
+        "badge": "New",
+        "description": "Maintain ideal TDS for safe drinking water."
+    },
+    {
+        "id": 8,
+        "name": "RO Storage Tank 12L",
+        "category": "Accessories",
+        "price": 1200,
+        "old_price": 1600,
+        "image": "ro-storage-tank-12l.webp",
+        "badge": "Best Seller",
+        "description": "Durable tank for RO water storage."
+    },
+    {
+        "id": 9,
+        "name": "Mineral Cartridge",
+        "category": "Filters",
+        "price": 400,
+        "old_price": 600,
+        "image": "mineral-cartridge.webp",
+        "badge": "Original",
+        "description": "Adds essential minerals back to purified water."
+    },
+    {
+        "id": 10,
+        "name": "Inline Post Carbon Filter",
+        "category": "Filters",
+        "price": 350,
+        "old_price": 500,
+        "image": "inline-post-carbon-filter.webp",
+        "badge": null,
+        "description": "Improves taste and removes odors from water."
+    },
+    {
+        "id": 11,
+        "name": "RO Faucet Chrome",
+        "category": "Accessories",
+        "price": 300,
+        "old_price": 450,
+        "image": "ro-faucet-chrome.webp",
+        "badge": "New",
+        "description": "Premium chrome finish faucet for RO system."
+    },
+    {
+        "id": 12,
+        "name": "Booster Pump 50 GPD",
+        "category": "Pumps",
+        "price": 1200,
+        "old_price": 1800,
+        "image": "booster-pump-50-gpd.webp",
+        "badge": null,
+        "description": "Compact pump for low-pressure water supply."
+    },
+    {
+        "id": 13,
+        "name": "RO UV+UF Combo Lamp",
+        "category": "Electronics",
+        "price": 800,
+        "old_price": 1200,
+        "image": "ro-uvuf-combo-lamp.webp",
+        "badge": "Combo Deal",
+        "description": "UV & UF combination lamp for maximum purification."
+    },
+    {
+        "id": 14,
+        "name": "Sediment Cartridge 5 Micron",
+        "category": "Filters",
+        "price": 200,
+        "old_price": 350,
+        "image": "sediment-cartridge-5-micron.webp",
+        "badge": null,
+        "description": "Protects RO membranes by removing sediments."
+    },
+    {
+        "id": 15,
+        "name": "RO Housing Connector Kit",
+        "category": "Accessories",
+        "price": 150,
+        "old_price": 250,
+        "image": "ro-housing-connector-kit.webp",
+        "badge": null,
+        "description": "All connectors required for RO installation."
+    },
+    {
+        "id": 16,
+        "name": "Copper Booster Pump 75 GPD",
+        "category": "Pumps",
+        "price": 1550,
+        "old_price": 2200,
+        "image": "copper-booster-pump-75-gpd.webp",
+        "badge": "Heavy Duty",
+        "description": "High-quality pump with copper winding."
+    },
+    {
+        "id": 17,
+        "name": "RO TDS Adjuster",
+        "category": "Electronics",
+        "price": 500,
+        "old_price": 750,
+        "image": "ro-tds-adjuster.webp",
+        "badge": "New",
+        "description": "Fine-tune TDS levels for better taste."
+    },
+    {
+        "id": 18,
+        "name": "RO Purifier Faucet Aerator",
+        "category": "Accessories",
+        "price": 120,
+        "old_price": 200,
+        "image": "ro-purifier-faucet-aerator.webp",
+        "badge": null,
+        "description": "Prevents splashing and saves water."
+    },
+    {
+        "id": 19,
+        "name": "RO Membrane 100 GPD",
+        "category": "Membranes",
+        "price": 950,
+        "old_price": 1300,
+        "image": "ro-membrane-100-gpd.webp",
+        "badge": "Best Seller",
+        "description": "High rejection membrane for clean water."
+    },
+    {
+        "id": 20,
+        "name": "RO Filter Housing Set",
+        "category": "Filters",
+        "price": 650,
+        "old_price": 900,
+        "image": "ro-filter-housing-set.webp",
+        "badge": "Combo Deal",
+        "description": "Complete housing set for sediment and carbon filters."
+    },
+    {
+        "id": 21,
+        "name": "RO System Flow Restrictor",
+        "category": "Accessories",
+        "price": 180,
+        "old_price": 300,
+        "image": "ro-system-flow-restrictor.webp",
+        "badge": null,
+        "description": "Regulates water flow to RO membrane."
+    },
+    {
+        "id": 22,
+        "name": "RO Booster Pump Controller",
+        "category": "Electronics",
+        "price": 700,
+        "old_price": 1000,
+        "image": "ro-booster-pump-controller.webp",
+        "badge": "Original",
+        "description": "Controller for automatic pump operation."
+    },
+    {
+        "id": 23,
+        "name": "RO Post Carbon Inline Filter",
+        "category": "Filters",
+        "price": 400,
+        "old_price": 600,
+        "image": "ro-post-carbon-inline.webp",
+        "badge": null,
+        "description": "Improves taste and removes odor after RO purification."
+    },
+    {
+        "id": 24,
+        "name": "RO Membrane 50 GPD",
+        "category": "Membranes",
+        "price": 650,
+        "old_price": 950,
+        "image": "ro-membrane-50-gpd.webp",
+        "badge": null,
+        "description": "Compact membrane for small RO systems."
+    },
+    {
+        "id": 25,
+        "name": "RO Faucet Extension Kit",
+        "category": "Accessories",
+        "price": 250,
+        "old_price": 400,
+        "image": "ro-faucet-extension-kit.webp",
+        "badge": "New",
+        "description": "Extend faucet height for kitchen convenience."
+    },
+    {
+        "id": 26,
+        "name": "RO UV Lamp Replacement",
+        "category": "Electronics",
+        "price": 400,
+        "old_price": 600,
+        "image": "ro-uv-lamp-replacement.webp",
+        "badge": "Original",
+        "description": "Replacement UV lamp for continued bacteria protection."
+    }
+]

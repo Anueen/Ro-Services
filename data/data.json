@@ -1,0 +1,163 @@
+{
+    "products": [
+        {
+            "ID": "P00001",
+            "name": "PALAK RO ULTRA Water Purification",
+            "model": "RO+UV+UF+ALK+TDS CONTROLLER Multi Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "max_duty_cycle_lpd": 200,
+            "storage_tank_l": 12,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon",
+                "RO Membrane"
+            ],
+            "alkaline_filter": "Palak RO Ultra use Alkaline filter for increasing minerals in water.",
+            "tds_adjustable": "Total Device of Solid Adjustable",
+            "uv_lamp_power_w": 11,
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "160 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/palak_ultra3_11500.jpg"
+        },
+        {
+            "ID": "P00002",
+            "name": "PALAK RO ULTRA TRP Water Purification",
+            "model": "RO+UV+UF+ALK+Mineral+TDS CONTROLLER Multi Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "storage_tank_l": 12,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon",
+                "RO Membrane"
+            ],
+            "alkaline_filter": "Palak RO Ultra TRP use Alkaline filter for increasing minerals in water.",
+            "tds_adjustable": "Total Device of Solid Adjustable",
+            "uv_lamp_power_w": 11,
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "110 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/PALAK_ultra_12500.jpg"
+        },
+        {
+            "ID": "P00003",
+            "name": "PALAK RO ULTRA Black",
+            "model": "RO+UV+UF+ALK+TDS CONTROLLER Multi Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "max_duty_cycle_lpd": 200,
+            "storage_tank_l": 12,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon",
+                "RO Membrane"
+            ],
+            "alkaline_filter": "Palak RO Ultra use Alkaline filter for increasing minerals in water.",
+            "tds_adjustable": "Total Device of Solid Adjustable",
+            "uv_lamp_power_w": 11,
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "160 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/Full-Black.jpg"
+        },
+        {
+            "ID": "P00004",
+            "name": "PALAK RO ULTRA Black TRP",
+            "model": "RO+UV+UF+ALK+TDS CONTROLLER Multi Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "max_duty_cycle_lpd": 200,
+            "storage_tank_l": 12,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon",
+                "RO Membrane"
+            ],
+            "alkaline_filter": "Palak RO Ultra use Alkaline filter for increasing minerals in water.",
+            "tds_adjustable": "Total Device of Solid Adjustable",
+            "uv_lamp_power_w": 11,
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "160 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/Black-TRP.jpg"
+        },
+        {
+            "ID": "P00005",
+            "name": "Dolphin",
+            "model": "Dolphin RO System Five Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "max_duty_cycle_lpd": 75,
+            "storage_tank_l": 8.5,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon",
+                "RO Membrane"
+            ],
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "160 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/dolphin.jpg"
+        },
+        {
+            "ID": "P00006",
+            "name": "Palak RO UTC RO+UV",
+            "model": "Palak RO UTC RO+UV System Five Stage Fully Automatic",
+            "purification_capacity_lph": 15,
+            "max_duty_cycle_lpd": 200,
+            "filter_cartridges": [
+                "Sediment",
+                "Activated Carbon"
+            ],
+            "min_inlet_water_pressure_kg_cm2": 0.3,
+            "input_voltage_ac": "160 - 300 V AC (50 Hz)",
+            "operating_voltage_dc": "24 V DC",
+            "dimensions_mm": {
+                "length": 395,
+                "width": 256,
+                "height": 551
+            },
+            "net_weight_kg": 10.5,
+            "warranty": "One Year on Parts & Labour & All Type Filter Cartridges",
+            "note": "Any Water Ground Water & Supply Water Your Home Made From Bisleri, Kinley & Aqua Fina Quality.",
+            "image_url": "/assets/images/aqua-fresh-uv-system.jpg"
+        }
+    ]
+}

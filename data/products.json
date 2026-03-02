@@ -1,0 +1,431 @@
+[
+    {
+        "id": 1471,
+        "name": "Norfrost Spring RO Water Purifier",
+        "brand": "Norfrost",
+        "price": 19500.0,
+        "old_price": null,
+        "image": "norfrost-spring-ro-water.webp",
+        "badge": "Out of Stock",
+        "rating": 4.5,
+        "reviews_count": 5,
+        "description": "The Norfrost Spring RO Water Purifier is designed to deliver pure and safe drinking water for your family. With a robust 4-stage filtration system featuring an advanced RO membrane, this purifier effectively removes impurities, making your water healthier. It boasts a heating capacity of 5.0 liters per hour, ensuring you have instant access to hot water for tea or cooking. The thermo electric cooling system allows you to enjoy chilled water on demand, with a cooling capacity of 1.5 liters. Its compact design makes it a perfect fit for any kitchen, while the 4-liter storage tank ensures you always have purified water on hand.",
+        "specifications": {
+            "Total Power": "615 Watts",
+            "Power Supply": "220-240V AC (50Hz/60Hz)/1Ph",
+            "Cooling Power": "95 Watts",
+            "Heating Power": "500 Watts",
+            "Heating Capacity": "5.0 Ltr. / Hour",
+            "Cooling System": "Thermo Electric Cooling",
+            "Cooling Capacity": "1.5 Ltr.",
+            "Storage Tank": "4 Ltr",
+            "Dimensions": "330mm x 427mm x 495mm",
+            "Filters": "4 Stage filtration with RO membrane"
+        },
+        "features": [
+            "4-stage filtration with RO membrane",
+            "5.0 Ltr./Hour heating capacity",
+            "1.5 Ltr. cooling capacity",
+            "4 Ltr. storage tank",
+            "Compact dimensions for easy placement",
+            "Hot and Cold Water Dispensing"
+        ],
+        "reviews": [
+            {
+                "name": "Rajesh Kumar",
+                "date": "November 30, 2025",
+                "rating": 5,
+                "title": "Excellent Water Purifier!",
+                "comment": "I bought this a month ago, and I am very happy. The water tastes great, and the heating feature is super convenient for tea."
+            },
+            {
+                "name": "Priya Sharma",
+                "date": "October 27, 2025",
+                "rating": 4,
+                "title": "Good Value for Money",
+                "comment": "This purifier does a great job. Cooling capacity is sufficient. Takes a bit of counter space though."
+            },
+            {
+                "name": "Amit Patel",
+                "date": "December 5, 2025",
+                "rating": 3,
+                "title": "Decent but Needs Improvement",
+                "comment": "Cooling system could be faster. Overall decent product."
+            },
+            {
+                "name": "Sneha Singh",
+                "date": "October 9, 2025",
+                "rating": 5,
+                "title": "Best Purchase Ever!",
+                "comment": "Fantastic! 4-stage filtration gives peace of mind. Just perfect."
+            },
+            {
+                "name": "Rahul Verma",
+                "date": "October 6, 2025",
+                "rating": 4,
+                "title": "Satisfactory",
+                "comment": "Met my expectations. Filter change is easy."
+            }
+        ],
+        "faqs": [
+            {
+                "q": "How does the 4-stage filtration process work?",
+                "a": "It uses Sediment, Carbon, RO Membrane, and Post-Carbon filters to remove physical, chemical, and biological impurities."
+            },
+            {
+                "q": "What is the heating capacity?",
+                "a": "It can heat up to 5.0 Liters per hour, perfect for instant tea or coffee."
+            },
+            {
+                "q": "How often do I replace filters?",
+                "a": "We recommend changing the sediment and carbon filters every 6 months and the RO membrane every 12-18 months."
+            }
+        ]
+    },
+    {
+        "id": 1472,
+        "name": "Norfrost Aqua Pure And Tasty",
+        "brand": "Norfrost",
+        "price": 17000,
+        "old_price": 18500,
+        "image": "norfrost-aqua-pure-and-tasty.webp",
+        "badge": "In Stock",
+        "rating": 4.0,
+        "reviews_count": 12,
+        "description": "Norfrost Aqua Pure offers essential purification for municipal water sources. It focuses on retaining natural minerals while removing harmful bacteria. Ideal for small families.",
+        "specifications": {
+            "Technology": "RO + UV",
+            "Storage": "7 Liters",
+            "Purification Capacity": "12 LPH",
+            "Membrane": "Thin Film Composite",
+            "Input Voltage": "110-240V AC"
+        },
+        "features": [
+            "Mineral Retention Technology",
+            "Auto Shut Off",
+            "Wall Mountable",
+            "High Purification Rate"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1473,
+        "name": "Norfrost Champion RO",
+        "brand": "Norfrost",
+        "price": 20000.0,
+        "old_price": null,
+        "image": "norfrost-champion-ro.webp",
+        "badge": "Best Seller",
+        "rating": 5.0,
+        "reviews_count": 0,
+        "description": "The Champion model is built for heavy-duty usage. It features a larger booster pump and a high-rejection RO membrane suitable for water with TDS up to 2000 ppm.",
+        "specifications": {
+            "Technology": "RO + UV + MTDS",
+            "Storage": "10 Liters",
+            "Body Material": "ABS Food Grade",
+            "Duty Cycle": "Up to 75 Liters/Day"
+        },
+        "features": [
+            "Heavy Duty Booster Pump",
+            "Works on Low Pressure",
+            "Digital Display",
+            "TDS Controller",
+            "as"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1474,
+        "name": "Norfrost H20 RO Water Purifier",
+        "brand": "Norfrost",
+        "price": 18000,
+        "old_price": 19500,
+        "image": "norfrost-h20-ro-water-purifier.webp",
+        "badge": "In Stock",
+        "rating": 4.2,
+        "reviews_count": 8,
+        "description": "Sleek and stylish, the H20 model fits modern kitchens perfectly. It comes with a detachable tank for easy cleaning.",
+        "specifications": {
+            "Technology": "RO",
+            "Storage": "8 Liters",
+            "Detachable Tank": "Yes",
+            "Weight": "6.5 Kg"
+        },
+        "features": [
+            "Detachable Tank",
+            "LED Indicators",
+            "Elegant Black Finish"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1479,
+        "name": "Pureit Marvella 10L RO MF",
+        "brand": "PureIt",
+        "price": 18500,
+        "old_price": null,
+        "image": "pureit-marvella-10l-ro-mf.webp",
+        "badge": "Fresh Stock",
+        "rating": 4.8,
+        "reviews_count": 40,
+        "description": "Pureit Marvella offers 10 liters of storage and RO+MF purification. Includes a fruit and vegetable purifier feature.",
+        "specifications": {
+            "Technology": "RO + MF",
+            "Storage": "10 Liters",
+            "Fruit Purifier": "Included",
+            "Warranty": "1 Year"
+        },
+        "features": [
+            "Fruit & Veg Purifier",
+            "Large Storage",
+            "Advance Alert System"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1594,
+        "name": "New Aqua Smart +",
+        "brand": "Aquafresh",
+        "price": 10500,
+        "old_price": 12500,
+        "image": "new-aqua-smart.webp",
+        "badge": "Save \u00e2\u201a\u00b92000",
+        "rating": 3.9,
+        "reviews_count": 3,
+        "description": "Budget-friendly RO system for standard homes. Provides basic RO purification with a clear storage tank.",
+        "specifications": {
+            "Technology": "RO + UV + TDS",
+            "Storage": "12 Liters",
+            "Operation": "Fully Automatic",
+            "Mounting": "Wall Mount"
+        },
+        "features": [
+            "Transparent Tank",
+            "Budget Friendly",
+            "Multi-stage Purification"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1631,
+        "name": "Bio+ Power Jug 2.8ltrs",
+        "brand": "BIO+",
+        "price": 1950,
+        "old_price": 2243,
+        "image": "bio-power-jug-28ltrs.webp",
+        "badge": "Save \u00e2\u201a\u00b9293",
+        "rating": 4.1,
+        "reviews_count": 15,
+        "description": "Portable Alkaline water jug. Converts acidic water into alkaline water instantly. Ideal for office and travel.",
+        "specifications": {
+            "Capacity": "2.8 Liters",
+            "Material": "BPA Free Plastic",
+            "Filter Life": "3000 Liters",
+            "pH Level": "8.5 - 9.5"
+        },
+        "features": [
+            "Portable",
+            "Increases pH",
+            "Anti-Oxidant Water"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1632,
+        "name": "Joss Premium Jug 3.5 ltrs",
+        "brand": "BIO+",
+        "price": 2999,
+        "old_price": 3449,
+        "image": "joss-premium-jug-35-ltrs.webp",
+        "badge": "Save \u00e2\u201a\u00b9450",
+        "rating": 4.3,
+        "reviews_count": 10,
+        "description": "Premium design alkaline jug with higher capacity. Ergonomic handle and easy pour spout.",
+        "specifications": {
+            "Capacity": "3.5 Liters",
+            "Indicator": "Digital Timer",
+            "Color": "White/Blue"
+        },
+        "features": [
+            "Digital Filter Indicator",
+            "Large Capacity",
+            "Ergonomic Design"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1633,
+        "name": "Joss Jug 3.5 ltrs (Standard)",
+        "brand": "BIO+",
+        "price": 2799,
+        "old_price": 3219,
+        "image": "joss-jug-35-ltrs.webp",
+        "badge": "Save \u00e2\u201a\u00b9420",
+        "rating": 4.0,
+        "reviews_count": 6,
+        "description": "Standard version of the Joss Jug. Provides excellent alkalinity without the digital indicator.",
+        "specifications": {
+            "Capacity": "3.5 Liters",
+            "Material": "Food Grade Plastic",
+            "Filter Type": "Cartridge"
+        },
+        "features": [
+            "Manual Indicator",
+            "Alkaline Water",
+            "Easy Grip"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1634,
+        "name": "Spring Jug 4.5 ltrs",
+        "brand": "BIO+",
+        "price": 2499,
+        "old_price": 2874,
+        "image": "spring-jug-45-ltrs.webp",
+        "badge": "Save \u00e2\u201a\u00b9375",
+        "rating": 4.2,
+        "reviews_count": 9,
+        "description": "High capacity jug for larger families. Fits easily in refrigerator doors.",
+        "specifications": {
+            "Capacity": "4.5 Liters",
+            "Design": "Slim Fit",
+            "Filter Stages": "4 Stage"
+        },
+        "features": [
+            "Fridge Friendly",
+            "High Capacity",
+            "Quick Filtration"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1637,
+        "name": "Bio+ Boost Up Bottle",
+        "brand": "BIO+",
+        "price": 1690,
+        "old_price": 1944,
+        "image": "bio-boost-up-bottle.webp",
+        "badge": "Save \u00e2\u201a\u00b9254",
+        "rating": 4.4,
+        "reviews_count": 30,
+        "description": "Personal alkaline bottle for gym and sports. Hydrogen rich water on the go.",
+        "specifications": {
+            "Capacity": "600 ml",
+            "Material": "Tritan",
+            "Color": "Various"
+        },
+        "features": [
+            "Hydrogen Rich",
+            "Leak Proof",
+            "Gym Ready"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1638,
+        "name": "Alka Tonic Bottle",
+        "brand": "BIO+",
+        "price": 1690,
+        "old_price": 1944,
+        "image": "alka-tonic-bottle.webp",
+        "badge": "In Stock",
+        "rating": 4.3,
+        "reviews_count": 22,
+        "description": "Stainless steel alkaline bottle. Keeps water cool and alkaline.",
+        "specifications": {
+            "Capacity": "750 ml",
+            "Material": "Stainless Steel 304",
+            "Insulation": "Double Wall"
+        },
+        "features": [
+            "Keeps Water Cold",
+            "Durable Steel",
+            "Alkaline Cartridge"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1701,
+        "name": "Kent Grand Plus",
+        "brand": "Kent",
+        "price": 21000,
+        "old_price": 23000,
+        "image": "kent-grand-plus.webp",
+        "badge": "Premium",
+        "rating": 4.7,
+        "reviews_count": 150,
+        "description": "India's most trusted RO purifier. Zero water wastage technology.",
+        "specifications": {
+            "Technology": "RO + UV + UF + TDS",
+            "Storage": "9 Liters",
+            "Recovery": "50%"
+        },
+        "features": [
+            "Zero Water Wastage",
+            "In-tank UV",
+            "TDS Control"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1702,
+        "name": "Aquaguard Ritz",
+        "brand": "Aquaguard",
+        "price": 22500,
+        "old_price": 25000,
+        "image": "aquaguard-ritz.webp",
+        "badge": "Luxury",
+        "rating": 4.6,
+        "reviews_count": 98,
+        "description": "Stainless steel tank water purifier with active copper technology.",
+        "specifications": {
+            "Tank": "Stainless Steel",
+            "Technology": "RO + UV + MTDS",
+            "Copper": "Yes"
+        },
+        "features": [
+            "Active Copper",
+            "Steel Tank",
+            "Hot Water"
+        ],
+        "reviews": [],
+        "faqs": []
+    },
+    {
+        "id": 1703,
+        "name": "Livpure Zinger",
+        "brand": "Livpure",
+        "price": 14999,
+        "old_price": 18990,
+        "image": "livpure-zinger.webp",
+        "badge": "Deal of Day",
+        "rating": 4.4,
+        "reviews_count": 75,
+        "description": "7 Stage advanced purification with mineralizer. Water saving technology.",
+        "specifications": {
+            "Stages": "7",
+            "Water Saving": "70%",
+            "Color": "White/Copper"
+        },
+        "features": [
+            "HR Technology",
+            "Mineralizer",
+            "Smart Indicators"
+        ],
+        "reviews": [],
+        "faqs": []
+    }
+]
